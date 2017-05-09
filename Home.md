@@ -1,5 +1,7 @@
 Welcome to the hessian wiki!
+
 //service.php 服务端代码
+
 class Service {
 	public function add($a, $b) {
 		return $a+$b;
